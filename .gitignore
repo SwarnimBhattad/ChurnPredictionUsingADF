@@ -1,0 +1,9 @@
+.azure/
+*.log
+*_status.txt
+*.csv
+*.png
+__pycache__/
+.ipynb_checkpoints/
+local_config.json
+.env

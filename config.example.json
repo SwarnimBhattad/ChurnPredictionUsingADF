@@ -1,0 +1,12 @@
+{
+  "azure": {
+    "subscription_id": "YOUR_SUBSCRIPTION_ID",
+    "resource_group": "YOUR_RESOURCE_GROUP",
+    "workspace_name": "YOUR_WORKSPACE_NAME",
+    "instance_name": "YOUR_COMPUTE_INSTANCE"
+  },
+  "storage": {
+    "account_name": "YOUR_STORAGE_ACCOUNT_NAME",
+    "container_name": "YOUR_CONTAINER_NAME"
+  }
+}
